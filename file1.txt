@@ -1,1 +1,2 @@
 this is my file one for git course 
+I am learning Git practically, not just memorising commands.
