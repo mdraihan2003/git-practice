@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-I am learning Python.
-=======
 I am learning JavaScript.
->>>>>>> feature-javascript
